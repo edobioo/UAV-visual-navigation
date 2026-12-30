@@ -1,0 +1,11 @@
+/.agents/
+/.aws/
+/.codex/
+/.venv/
+/build/
+/build-debug/
+/output/
+__pycache__/
+
+# Local map data used by the navigation demo.
+/orthomaps/*.tif
